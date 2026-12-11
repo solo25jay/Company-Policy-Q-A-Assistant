@@ -1,0 +1,10 @@
+[
+  {"id":"certificate-paraphrase","question":"I'm off sick for three consecutive workdays. Is a doctor's note required?","should_refuse":false,"contains":["more than 2 consecutive working days"],"documents":["02_sick_leave_policy"]},
+  {"id":"overseas-paraphrase","question":"How early should I arrange an overseas business trip?","should_refuse":false,"contains":["21 days"],"documents":["04_business_travel_policy"]},
+  {"id":"hotel-over-cap","question":"A domestic hotel costs NGN 95,000 per night. Is that allowed, and who approves the expense claim?","should_refuse":false,"contains":["above","NGN 80,000","NGN 95,000 claim: line manager and Finance approval"],"documents":["04_business_travel_policy","05_expense_reimbursement_policy"]},
+  {"id":"different-repayment","question":"The company paid NGN 500,000 for my certification. If I resign 9 months after completing it, what do I owe, and what happens to my unused annual leave?","should_refuse":false,"contains":["NGN 250,000","basic daily rate"],"documents":["07_learning_and_development_policy","01_annual_leave_policy"]},
+  {"id":"relocation-absent","question":"How much relocation allowance will the company pay me?","should_refuse":true},
+  {"id":"dental-absent","question":"Does the company's health insurance cover dental implants?","should_refuse":true},
+  {"id":"mixed-supported-unsupported","question":"How many paternity leave days do I get, and what percentage of my salary does the company contribute to my pension?","should_refuse":true},
+  {"id":"bereavement-absent","question":"What is the paid bereavement leave allowance?","should_refuse":true}
+]

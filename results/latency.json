@@ -1,0 +1,8 @@
+{
+  "requests": 15,
+  "http_errors": 0,
+  "min_ms": 13207,
+  "max_ms": 46482,
+  "median_ms": 18250,
+  "total_ms": 337293
+}

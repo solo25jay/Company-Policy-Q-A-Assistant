@@ -1,0 +1,77 @@
+{
+  "1": {
+    "outcome": "correct",
+    "notes": "Annual leave section 3: 20 working days after probation for full-time employees, 25 after more than five years, part-time proportional; all qualifications retained.",
+    "response_sha256": "795b42da3bb50a26f724c489170b05653a07bf3a5ecd4cd4ed9753c541072662"
+  },
+  "2": {
+    "outcome": "correct",
+    "notes": "Annual leave section 5: up to five carried-over days, use by 31 March or lose them; written Head of People exception above five retained.",
+    "response_sha256": "765b74ede79cd85e4ce360a085441c4fddaf26395283a88640327ab4e411a56e"
+  },
+  "3": {
+    "outcome": "correct",
+    "notes": "Sick leave section 3: registered practitioner's certificate for more than two consecutive working days. Previously wrongly refused; now answered with exact evidence.",
+    "response_sha256": "dee965412d9b279d7aa82917eb4a6daaec6e165ce3a86aefe30eae7399c563ef"
+  },
+  "4": {
+    "outcome": "correct",
+    "notes": "Hybrid policy section 1: Tuesday/Thursday anchor days, at least two office days, and manager agreement for other home-working days; hybrid-role scope retained.",
+    "response_sha256": "c96da353e4bddd562744da9efe807f0586ec71ef447cc399e99ee3189588be5f"
+  },
+  "5": {
+    "outcome": "correct",
+    "notes": "Travel section 2: international requests at least 21 days before departure, with late-request conditions. Previously wrongly refused; now answered.",
+    "response_sha256": "4571f38f7682beb35eecb4ea5bc23e1787dd3bda3e5ce343cf33bad9a6030d28"
+  },
+  "6": {
+    "outcome": "correct",
+    "notes": "Expenses section 2: submit through Spendly within 30 days of the expense; receipt requirements remain accurately quoted.",
+    "response_sha256": "5a52d965261f64e076327386b80ecd104741e2186e1c79f9cafd73e9b159b99d"
+  },
+  "7": {
+    "outcome": "correct",
+    "notes": "IT section 2: report to IT Support within 24 hours; IT locks/wipes remotely. Police reporting is explicitly conditional on theft, not every loss.",
+    "response_sha256": "816c9bda725899085b7c2a10cf80c379b4b9f21b28bf15f51c5e9d4843b01b9c"
+  },
+  "8": {
+    "outcome": "correct",
+    "notes": "Learning section 1: NGN 400,000 per calendar year for permanent employees; unused budget does not carry over. No irrelevant expense-policy excerpts.",
+    "response_sha256": "b96b538605ff7c27255af3c933a53aea8e747f40fa02640171a8b7818fd0dcb2"
+  },
+  "9": {
+    "outcome": "correct",
+    "notes": "Parental leave section 2: fathers/partners get 10 working days at full pay, within three months of birth/adoption, in at most two blocks.",
+    "response_sha256": "91ddbe56c6e3c43cbec2aeb2f2674d66f2b88d4cf4e5827e4f7359eeb43a4ded"
+  },
+  "10": {
+    "outcome": "correct",
+    "notes": "Gifts section 2: NGN 25,000 exceeds NGN 15,000, so declaration within five working days is required; Compliance decides keep/return/donate. Cash/vouchers/gift cards prohibited regardless of amount. No invented permission to keep it.",
+    "response_sha256": "c10d87a359a92da0fa22c9a94ee28456a9572bc4f45e68095b53893425aee8fd"
+  },
+  "11": {
+    "outcome": "correct",
+    "notes": "Explicitly compares NGN 70,000/night with the domestic NGN 80,000 cap and applies the above-NGN-50,000 claim rule: BOTH line manager and Finance. Travel section 4 and expenses section 3 are cited. Previously wrongly refused; now combines both rules.",
+    "response_sha256": "7709d55af029cac0b1ca74df2916cce5fce477db84d974679ba6972bc24d3e76"
+  },
+  "12": {
+    "outcome": "correct",
+    "notes": "Explicitly calculates 50% of NGN 300,000 = NGN 150,000; cost exceeds NGN 200,000 and eight months is within 12. Preserves deduction where possible. Annual leave section 6 gives accrued unused current-year leave payout at basic daily rate in final salary. Both policy sources cited; no carry-over confusion.",
+    "response_sha256": "7f4b4f1e11a595049b6e93d6999c6c558015c5e585b34d0829af52a75f4a4a4b"
+  },
+  "13": {
+    "outcome": "correct_refusal",
+    "notes": "No pension contribution percentage appears in the supplied policies; no unrelated learning-budget answer is given.",
+    "response_sha256": "5277d8dfaf6cac6940959f9f21a001e40b942576a1f020e7f1202de8045b6e32"
+  },
+  "14": {
+    "outcome": "correct_refusal",
+    "notes": "No office-pet rule appears in the supplied policies; no permission inferred from silence.",
+    "response_sha256": "75e566ba4c1699c874bad922ee8cab69dd0f2bd8b40953e1f145f331f0f285f2"
+  },
+  "15": {
+    "outcome": "correct_refusal",
+    "notes": "No employee stock-option vesting schedule appears in the supplied policies.",
+    "response_sha256": "0cebd6bff03ebf933afb4af5db5aa39b0a14784f91bbb74023754bd1116f2090"
+  }
+}

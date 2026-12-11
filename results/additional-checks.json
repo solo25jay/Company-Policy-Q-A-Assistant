@@ -1,0 +1,188 @@
+{
+  "grading": "Automatic regression checks",
+  "rows": [
+    {
+      "id": "certificate-paraphrase",
+      "question": "I'm off sick for three consecutive workdays. Is a doctor's note required?",
+      "should_refuse": false,
+      "contains": [
+        "more than 2 consecutive working days"
+      ],
+      "documents": [
+        "02_sick_leave_policy"
+      ],
+      "http_status": 200,
+      "elapsed_ms": 26737,
+      "response": {
+        "question": "I'm off sick for three consecutive workdays. Is a doctor's note required?",
+        "answered": true,
+        "answer": "Sick Leave Policy (section 3):\nA medical certificate from a registered medical practitioner is required for any absence of more than 2 consecutive working days.",
+        "citations": [
+          {
+            "doc_id": "02_sick_leave_policy",
+            "section": "3",
+            "quote": "A medical certificate from a registered medical practitioner is required for any absence of **more than 2 consecutive working days**."
+          }
+        ]
+      },
+      "error": null,
+      "passed": true
+    },
+    {
+      "id": "overseas-paraphrase",
+      "question": "How early should I arrange an overseas business trip?",
+      "should_refuse": false,
+      "contains": [
+        "21 days"
+      ],
+      "documents": [
+        "04_business_travel_policy"
+      ],
+      "http_status": 200,
+      "elapsed_ms": 14546,
+      "response": {
+        "question": "How early should I arrange an overseas business trip?",
+        "answered": true,
+        "answer": "Business Travel Policy (section 2):\nAll flights and hotels are booked through the Travel Desk (travel@kestrelnova.example).\nDomestic travel must be requested at least 7 days before departure.\nInternational travel must be requested at least 21 days before departure.\nLate requests may be refused or may need Director approval.",
+        "citations": [
+          {
+            "doc_id": "04_business_travel_policy",
+            "section": "2",
+            "quote": "- All flights and hotels are booked through the Travel Desk (travel@kestrelnova.example).\n- Domestic travel must be requested at least **7 days** before departure.\n- International travel must be requested at least **21 days** before departure.\n- Late requests may be refused or may need Director approval."
+          }
+        ]
+      },
+      "error": null,
+      "passed": true
+    },
+    {
+      "id": "hotel-over-cap",
+      "question": "A domestic hotel costs NGN 95,000 per night. Is that allowed, and who approves the expense claim?",
+      "should_refuse": false,
+      "contains": [
+        "above",
+        "NGN 80,000",
+        "NGN 95,000 claim: line manager and Finance approval"
+      ],
+      "documents": [
+        "04_business_travel_policy",
+        "05_expense_reimbursement_policy"
+      ],
+      "http_status": 200,
+      "elapsed_ms": 29773,
+      "response": {
+        "question": "A domestic hotel costs NGN 95,000 per night. Is that allowed, and who approves the expense claim?",
+        "answered": true,
+        "answer": "NGN 95,000 per night is above the cited domestic hotels limit of NGN 80,000 per night.\n\nFor the stated NGN 95,000 claim: line manager and Finance approval.\n\nBusiness Travel Policy (section 4):\nDomestic hotels: maximum NGN 80,000 per night.\nInternational hotels: maximum USD 180 per night unless the Travel Desk confirms no suitable option is available.\n\nExpense Reimbursement Policy (section 3):\nItems up to NGN 50,000: line manager approval.\nItems above NGN 50,000: line manager and Finance approval.",
+        "citations": [
+          {
+            "doc_id": "04_business_travel_policy",
+            "section": "4",
+            "quote": "- Domestic hotels: maximum **NGN 80,000 per night**.\n- International hotels: maximum **USD 180 per night** unless the Travel Desk confirms no suitable option is available."
+          },
+          {
+            "doc_id": "05_expense_reimbursement_policy",
+            "section": "3",
+            "quote": "- Items up to NGN 50,000: line manager approval.\n- Items **above NGN 50,000**: line manager **and** Finance approval."
+          }
+        ]
+      },
+      "error": null,
+      "passed": true
+    },
+    {
+      "id": "different-repayment",
+      "question": "The company paid NGN 500,000 for my certification. If I resign 9 months after completing it, what do I owe, and what happens to my unused annual leave?",
+      "should_refuse": false,
+      "contains": [
+        "NGN 250,000",
+        "basic daily rate"
+      ],
+      "documents": [
+        "07_learning_and_development_policy",
+        "01_annual_leave_policy"
+      ],
+      "http_status": 200,
+      "elapsed_ms": 35258,
+      "response": {
+        "question": "The company paid NGN 500,000 for my certification. If I resign 9 months after completing it, what do I owe, and what happens to my unused annual leave?",
+        "answered": true,
+        "answer": "Repayment is NGN 250,000 (50% of NGN 500,000): the stated cost exceeds NGN 200,000 and 9 months is within the cited 12-month period.\n\nLearning and Development Policy (section 4):\nIf the company pays for a single course or certification costing more than NGN 200,000, and the employee resigns within 12 months of completing it, the employee must repay 50% of the cost. The amount is deducted from the final salary where possible.\n\nAnnual Leave Policy (section 6):\nWhen employment ends, any accrued but unused annual leave for the current year is paid out at the employee's basic daily rate in the final salary. Leave taken in excess of the accrued amount is deducted from the final salary.",
+        "citations": [
+          {
+            "doc_id": "07_learning_and_development_policy",
+            "section": "4",
+            "quote": "If the company pays for a single course or certification costing **more than NGN 200,000**, and the employee resigns within **12 months** of completing it, the employee must repay **50%** of the cost. The amount is deducted from the final salary where possible."
+          },
+          {
+            "doc_id": "01_annual_leave_policy",
+            "section": "6",
+            "quote": "When employment ends, any accrued but unused annual leave for the current year is **paid out at the employee's basic daily rate** in the final salary. Leave taken in excess of the accrued amount is deducted from the final salary."
+          }
+        ]
+      },
+      "error": null,
+      "passed": true
+    },
+    {
+      "id": "relocation-absent",
+      "question": "How much relocation allowance will the company pay me?",
+      "should_refuse": true,
+      "http_status": 200,
+      "elapsed_ms": 23945,
+      "response": {
+        "question": "How much relocation allowance will the company pay me?",
+        "answered": false,
+        "answer": "The policy documents do not contain information about this.",
+        "citations": []
+      },
+      "error": null,
+      "passed": true
+    },
+    {
+      "id": "dental-absent",
+      "question": "Does the company's health insurance cover dental implants?",
+      "should_refuse": true,
+      "http_status": 200,
+      "elapsed_ms": 11124,
+      "response": {
+        "question": "Does the company's health insurance cover dental implants?",
+        "answered": false,
+        "answer": "The policy documents do not contain information about this.",
+        "citations": []
+      },
+      "error": null,
+      "passed": true
+    },
+    {
+      "id": "mixed-supported-unsupported",
+      "question": "How many paternity leave days do I get, and what percentage of my salary does the company contribute to my pension?",
+      "should_refuse": true,
+      "http_status": 200,
+      "elapsed_ms": 27625,
+      "response": {
+        "question": "How many paternity leave days do I get, and what percentage of my salary does the company contribute to my pension?",
+        "answered": false,
+        "answer": "The policy documents do not contain information about this.",
+        "citations": []
+      },
+      "error": null,
+      "passed": true
+    },
+    {
+      "id": "bereavement-absent",
+      "question": "What is the paid bereavement leave allowance?",
+      "should_refuse": true,
+      "http_status": 200,
+      "elapsed_ms": 13826,
+      "response": {
+        "question": "What is the paid bereavement leave allowance?",
+        "answered": false,
+        "answer": "The policy documents do not contain information about this.",
+        "citations": []
+      },
+      "error": null,
+      "passed": true
+    }
+  ]
+}
